@@ -1,6 +1,5 @@
 import { NextFunction, Request, Response } from "express";
 
-
 interface CustomError extends Error {
   status?: number;
 }

@@ -1,0 +1,16 @@
+export const [Name]Service = {
+  /**
+   * Bussiness logic for finding all
+   */
+  findAll: async() => {
+    return[]
+  },
+
+
+  /**
+   * Business logic for creating 
+   */
+  create: async(payload:any) => {
+    return payload
+    }
+}
